@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "359234310083",
+    "project_id": "apprestfulxml",
+    "storage_bucket": "apprestfulxml.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359234310083:android:ff6584601fa17c0e66b776",
+        "android_client_info": {
+          "package_name": "com.example.productapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtXERvnUsBd0GiGVZBKLJFa32VLFloZpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359234310083:android:373568548c3a3c5966b776",
+        "android_client_info": {
+          "package_name": "com.example.productapp.ui.view"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtXERvnUsBd0GiGVZBKLJFa32VLFloZpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
